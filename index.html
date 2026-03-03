@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global News | Independent & Authoritative</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Scripts -->
+    <script src="data/news.js"></script>
+    <script src="components/ui.js"></script>
+</head>
+<body>
+    <main style="padding-top: 150px;">
+        <div class="container home-layout">
+            <div class="main-column">
+                <!-- Hero Section -->
+                <section class="hero shadow-md border-radius" style="border-radius: 12px;">
+                    <div class="hero-slider" id="heroSlider">
+                        <!-- Injected via JS -->
+                    </div>
+                </section>
+
+                <div class="conflict-tracker">
+                    <div class="section-title">Global Situation Map</div>
+                    <div class="map-container" id="conflictMap">
+                        <!-- Injected via JS -->
+                    </div>
+                </div>
+
+                <section class="latest-news">
+                    <h2 class="section-title">Latest Headlines</h2>
+                    <div class="news-grid" id="homeNewsFeed">
+                        <!-- Injected via JS (40 items) -->
+                    </div>
+                </section>
+            </div>
+
+            <aside class="sidebar-column">
+                <div id="aiInsightContainer">
+                    <!-- Injected via JS -->
+                </div>
+                
+                <div style="margin-top: 3rem;" class="sticky-weather">
+                    <h3 class="section-title" style="font-size: 1.5rem;">Market Overview</h3>
+                    <div style="background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; padding: 1.5rem;">
+                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 1rem;">
+                            <li style="display: flex; justify-content: space-between;"><span>S&P 500</span><span style="color: var(--accent-green); font-weight: bold;">+1.2%</span></li>
+                            <li style="display: flex; justify-content: space-between;"><span>NASDAQ</span><span style="color: var(--accent-green); font-weight: bold;">+1.8%</span></li>
+                            <li style="display: flex; justify-content: space-between;"><span>FTSE 100</span><span style="color: var(--accent-red); font-weight: bold;">-0.4%</span></li>
+                            <li style="display: flex; justify-content: space-between;"><span>Nikkei 225</span><span style="color: var(--accent-green); font-weight: bold;">+2.1%</span></li>
+                            <li style="display: flex; justify-content: space-between;"><span>Crude Oil</span><span style="color: var(--accent-red); font-weight: bold;">-1.1%</span></li>
+                            <li style="display: flex; justify-content: space-between;"><span>Gold</span><span style="color: var(--accent-green); font-weight: bold;">+0.5%</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+    <script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Global News</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="data/news.js"></script>
+    <script src="components/ui.js"></script>
+</head>
+
+<body>
+    <main style="padding-top: 120px;">
+        <div class="container" style="max-width: 800px; margin: 0 auto;">
+            <h1 class="section-title animate-fade-up" style="font-size: 3.5rem;">Contact Us</h1>
+            <div class="article-body animate-fade-up" style="animation-delay: 0.2s;">
+                <p>We value communication with our readers. Use the form below or our direct channels to get in touch
+                    with our editorial boards and support staff.</p>
+
+                <div
+                    style="background: var(--bg-secondary); padding: 2rem; border-radius: 8px; border: 1px solid var(--border-color); margin-top: 2rem;">
+                    <form onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                        <div style="margin-bottom: 1.5rem;">
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Full Name</label>
+                            <input type="text"
+                                style="width: 100%; padding: 0.8rem; border: 1px solid var(--border-color); border-radius: 4px; background: var(--bg-tertiary); color: var(--text-primary);"
+                                required>
+                        </div>
+                        <div style="margin-bottom: 1.5rem;">
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Email
+                                Address</label>
+                            <input type="email"
+                                style="width: 100%; padding: 0.8rem; border: 1px solid var(--border-color); border-radius: 4px; background: var(--bg-tertiary); color: var(--text-primary);"
+                                required>
+                        </div>
+                        <div style="margin-bottom: 1.5rem;">
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Message</label>
+                            <textarea
+                                style="width: 100%; padding: 0.8rem; border: 1px solid var(--border-color); border-radius: 4px; background: var(--bg-tertiary); color: var(--text-primary); min-height: 150px;"
+                                required></textarea>
+                        </div>
+                        <button type="submit"
+                            style="background: var(--accent-blue); color: white; border: none; padding: 1rem 2rem; border-radius: 4px; font-weight: 700; cursor: pointer;">Send
+                            Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
